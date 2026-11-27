@@ -3,8 +3,11 @@
 **Point an agent at a URL. Find out what actually stops it: with receipts.**
 
 **0.5.0**: stamped final at the ship-readiness pass (release
-candidate at Wave 9). Not yet published; the launch hold stands. What is proven, what is not, and what the ship
-decision still needs: [campaign/LAUNCH-READINESS.md](campaign/LAUNCH-READINESS.md).
+candidate at Wave 9). Published on npm as `@reneturcios/wallcheck`:
+the npm package is live (the launch hold in the campaign record
+applies to the full 0.5.0 launch, not the npm package). What is
+proven, what is not, and what the ship decision still needs:
+[campaign/LAUNCH-READINESS.md](campaign/LAUNCH-READINESS.md).
 
 Agents die silently on bot walls. A fetch returns 403, a browser session
 churns through environment after environment, an upload never starts : 
